@@ -1,0 +1,4 @@
+
+.appbar { display:flex; justify-content:space-between; padding:10px; background:#1976d2; color:white; align-items:center;}
+.appbar a { color: white; margin-right:10px; text-decoration:none;}
+.search { padding:6px; margin-right:10px;}
